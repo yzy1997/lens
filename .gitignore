@@ -1,0 +1,53 @@
+# ---- Data / results (not tracked) ----
+data/
+datasets/
+results/
+results_links/
+outputs/
+checkpoints/
+runs/
+logs/
+*.npy
+*.npz
+*.fits
+*.fits.gz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.parquet
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# ---- Archives ----
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# ---- Backups / scratch ----
+*.bak
+*.bak_*
+*~
+*.swp
+.DS_Store
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- Slurm ----
+slurm-*.out
+*.err
+
+# ---- Local tooling ----
+.claude/settings.local.json
